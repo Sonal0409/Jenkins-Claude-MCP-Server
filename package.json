@@ -1,0 +1,16 @@
+{
+  "name": "jenkins-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Jenkins: manage jobs, troubleshoot failures, install plugins, with human approval for destructive actions",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "inspect": "npx @modelcontextprotocol/inspector node index.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "zod": "^3.25.0"
+  }
+}
